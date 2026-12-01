@@ -1751,6 +1751,12 @@
     "name": "Mina",
     "symbol": "MINA"
   },
+  "MINIMAXB": {
+    "id": 42950,
+    "slug": "minimax-group-tokenized-bstocks",
+    "name": "Minimax Group Tokenized bStocks",
+    "symbol": "MINIMAXB"
+  },
   "MIRA": {
     "id": 38495,
     "slug": "mira-network",
@@ -2669,6 +2675,12 @@
     "name": "Bittensor",
     "symbol": "TAO"
   },
+  "TENCENTB": {
+    "id": 42951,
+    "slug": "tencent-holdings-tokenized-bstocks",
+    "name": "Tencent Holdings Tokenized bStocks",
+    "symbol": "TENCENTB"
+  },
   "TFUEL": {
     "id": 3822,
     "slug": "theta-fuel",
@@ -2770,6 +2782,12 @@
     "slug": "test-token-bsc",
     "name": "Test",
     "symbol": "TST"
+  },
+  "TTWOB": {
+    "id": 42925,
+    "slug": "take-two-interactive-software-inc-tokenized-bstocks",
+    "name": "Take-Two Interactive Software, Inc Tokenized bStocks",
+    "symbol": "TTWOB"
   },
   "TURBO": {
     "id": 24911,
@@ -3094,6 +3112,12 @@
     "slug": "horizen",
     "name": "Horizen",
     "symbol": "ZEN"
+  },
+  "ZHIPUB": {
+    "id": 42952,
+    "slug": "zai-tokenized-bstocks",
+    "name": "Z.AI Tokenized bStocks",
+    "symbol": "ZHIPUB"
   },
   "ZIL": {
     "id": 2469,
