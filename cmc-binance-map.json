@@ -1775,6 +1775,12 @@
     "name": "Momentum",
     "symbol": "MMT"
   },
+  "MON": {
+    "id": 30495,
+    "slug": "monad",
+    "name": "Monad",
+    "symbol": "MON"
+  },
   "MORPHO": {
     "id": 34104,
     "slug": "morpho",
