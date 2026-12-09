@@ -713,6 +713,12 @@
     "name": "Cookie DAO",
     "symbol": "COOKIE"
   },
+  "COSTB": {
+    "id": 43000,
+    "slug": "costco-tokenized-bstocks",
+    "name": "Costco Tokenized bStocks",
+    "symbol": "COSTB"
+  },
   "COTI": {
     "id": 3992,
     "slug": "coti",
@@ -3029,6 +3035,12 @@
     "name": "eCash",
     "symbol": "XEC"
   },
+  "XIAOMIB": {
+    "id": 42999,
+    "slug": "xiaomi-tokenized-bstocks",
+    "name": "Xiaomi Tokenized bStocks",
+    "symbol": "XIAOMIB"
+  },
   "XLM": {
     "id": 512,
     "slug": "stellar",
@@ -3124,6 +3136,12 @@
     "slug": "zai-tokenized-bstocks",
     "name": "Z.AI Tokenized bStocks",
     "symbol": "ZHIPUB"
+  },
+  "ZHONGJIB": {
+    "id": 42998,
+    "slug": "zhongji-innolight-tokenized-bstocks",
+    "name": "Zhongji Innolight Tokenized bStocks",
+    "symbol": "ZHONGJIB"
   },
   "ZIL": {
     "id": 2469,
