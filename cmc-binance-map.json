@@ -2147,6 +2147,12 @@
     "name": "Powerledger",
     "symbol": "POWR"
   },
+  "PREDICT": {
+    "id": 42642,
+    "slug": "predict-fun",
+    "name": "Predict.fun",
+    "symbol": "PREDICT"
+  },
   "PROM": {
     "id": 4120,
     "slug": "prom",
