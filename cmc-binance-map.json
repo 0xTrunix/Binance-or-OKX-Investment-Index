@@ -593,6 +593,12 @@
     "name": "Bitcoin",
     "symbol": "BTC"
   },
+  "BYDB": {
+    "id": 43065,
+    "slug": "byd-tokenized-bstocks",
+    "name": "BYD  Tokenized bStocks",
+    "symbol": "BYDB"
+  },
   "C": {
     "id": 37340,
     "slug": "chainbase",
@@ -1144,6 +1150,12 @@
     "slug": "ge-vernova-inc-tokenized-bstocks",
     "name": "GE Vernova Inc Tokenized bStocks",
     "symbol": "GEVB"
+  },
+  "GIGADEVB": {
+    "id": 43067,
+    "slug": "gigadevice-tokenized-bstocks",
+    "name": "GigaDevice Tokenized bStocks",
+    "symbol": "GIGADEVB"
   },
   "GIGGLE": {
     "id": 38470,
@@ -2111,12 +2123,6 @@
     "name": "Plume",
     "symbol": "PLUME"
   },
-  "PNUT": {
-    "id": 33788,
-    "slug": "peanut-the-squirrel",
-    "name": "Peanut the Squirrel",
-    "symbol": "PNUT"
-  },
   "POL": {
     "id": 28321,
     "slug": "polygon-ecosystem-token",
@@ -2128,6 +2134,12 @@
     "slug": "polymesh",
     "name": "Polymesh",
     "symbol": "POLYX"
+  },
+  "POPMARTB": {
+    "id": 43066,
+    "slug": "pop-mart-tokenized-bstocks",
+    "name": "Pop Mart  Tokenized bStocks",
+    "symbol": "POPMARTB"
   },
   "PORTAL": {
     "id": 29555,
