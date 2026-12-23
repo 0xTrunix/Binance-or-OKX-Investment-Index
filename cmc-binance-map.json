@@ -1169,12 +1169,6 @@
     "name": "Golem",
     "symbol": "GLM"
   },
-  "GLMR": {
-    "id": 6836,
-    "slug": "moonbeam",
-    "name": "Moonbeam",
-    "symbol": "GLMR"
-  },
   "GLWB": {
     "id": 40795,
     "slug": "corning-tokenized-bstocks",
@@ -1204,12 +1198,6 @@
     "slug": "gnosis-gno",
     "name": "Gnosis",
     "symbol": "GNO"
-  },
-  "GNS": {
-    "id": 13663,
-    "slug": "gains-network",
-    "name": "Gains Network",
-    "symbol": "GNS"
   },
   "GOOGLB": {
     "id": 40793,
@@ -1270,12 +1258,6 @@
     "slug": "hedera",
     "name": "Hedera",
     "symbol": "HBAR"
-  },
-  "HEI": {
-    "id": 35724,
-    "slug": "heima",
-    "name": "Heima",
-    "symbol": "HEI"
   },
   "HEMI": {
     "id": 38159,
@@ -1571,6 +1553,12 @@
     "name": "KraneShares STAR Market 50 ETF Tokenized bStocks",
     "symbol": "KSTRB"
   },
+  "KUAISHOUB": {
+    "id": 43085,
+    "slug": "kuaishou-technology-tokenized-bstocks",
+    "name": "Kuaishou Technology Tokenized bStocks",
+    "symbol": "KUAISHOUB"
+  },
   "LA": {
     "id": 36510,
     "slug": "lagrange",
@@ -1733,6 +1721,12 @@
     "name": "MegaETH",
     "symbol": "MEGA"
   },
+  "MEITUANB": {
+    "id": 43087,
+    "slug": "meituan-tokenized-bstocks",
+    "name": "Meituan Tokenized bStocks",
+    "symbol": "MEITUANB"
+  },
   "MELIB": {
     "id": 42859,
     "slug": "mercadolibre-tokenized-bstocks",
@@ -1810,12 +1804,6 @@
     "slug": "movement",
     "name": "Movement",
     "symbol": "MOVE"
-  },
-  "MOVR": {
-    "id": 9285,
-    "slug": "moonriver",
-    "name": "Moonriver",
-    "symbol": "MOVR"
   },
   "MRNAB": {
     "id": 41961,
@@ -1960,6 +1948,12 @@
     "slug": "nvidia-tokenized-bstocks",
     "name": "NVIDIA Tokenized bStocks",
     "symbol": "NVDAB"
+  },
+  "NVDLB": {
+    "id": 43086,
+    "slug": "graniteshares-2x-long-nvda-etf-tokenized-bstocks",
+    "name": "GraniteShares 2x Long NVDA ETF Tokenized bStocks",
+    "symbol": "NVDLB"
   },
   "NXPC": {
     "id": 36044,
